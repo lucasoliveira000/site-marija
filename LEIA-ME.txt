@@ -1,0 +1,22 @@
+# Essência Perfumaria
+
+Catálogo estático em HTML e CSS. O único JavaScript é `js/config.js`, usado para configurar os links do WhatsApp.
+
+## Como configurar o WhatsApp
+Abra `js/config.js` e altere `whatsapp` para o número completo com código do país e DDD, somente números. Exemplo: `5588999999999`.
+
+## Como adicionar produtos e imagens
+Cada categoria tem quatro cartões de exemplo diretamente no HTML. Edite nome, descrição e valor. Troque o caminho `src` da tag `<img>` pelo nome da imagem que você colocar na pasta `imagens/`.
+
+Exemplo: `imagens/perfumes-produto-01.jpg`.
+
+Você pode duplicar ou remover blocos `<article class="product-card">` conforme a quantidade de produtos.
+
+## Arquivos
+- `index.html`: página inicial.
+- As outras páginas HTML: uma por categoria.
+- `css/style.css`: toda a aparência e responsividade.
+- `js/config.js`: configuração única do WhatsApp.
+- `imagens/`: pasta para suas imagens.
+
+Observação: os arquivos CSS e JavaScript originais não foram enviados nesta conversa. Por isso, esta entrega usa uma folha de estilos nova, criada a partir da estrutura e identidade descritas nos HTML recebidos. Os nomes, descrições e preços dos produtos são campos de exemplo para preenchimento manual.
