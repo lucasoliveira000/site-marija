@@ -1,6 +1,11 @@
 :root{
-  --vinho:#590019; --vinho-escuro:#430013; --dourado:#c9a56a;
-  --creme:#fff7ed; --creme-2:#f8eadb; --texto:#3b2422; --borda:#dfc9ad;
+  --vinho:#590019; 
+  --vinho-escuro:#430013; 
+  --dourado:#c9a56a;
+  --creme:#fff7ed; 
+  --creme-2:#f8eadb; 
+  --texto:#3b2422; 
+  --borda:#dfc9ad;
   --largura:1120px;
 }
 *{box-sizing:border-box}
@@ -55,7 +60,10 @@ img{display:block;max-width:100%}
 .benefit{padding:12px 8px;border-right:1px solid var(--dourado);font-size:13px}
 .benefit:last-child{border:0}
 .benefit svg{width:32px;height:32px;stroke:var(--vinho);fill:none;stroke-width:1.5;margin:0 auto 8px}
-.about-band{background:var(--creme-2);display:grid;grid-template-columns:1fr 1fr;align-items:center}
+
+.about-band{
+  background:var(--creme-2);display:grid;grid-template-columns:1fr 1fr;align-items:center
+}
 .about-copy{padding:22px max(16px,calc((100vw - var(--largura))/2)}
 .about-copy h2{font: bold 25px Georgia,serif;color:var(--vinho);margin:0 0 6px}
 .about-copy p{line-height:1.45;margin:0}
