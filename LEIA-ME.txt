@@ -1,22 +1,49 @@
-# Essência Perfumaria
+CATÁLOGO MARIJA - COMO PERSONALIZAR
 
-Catálogo estático em HTML e CSS. O único JavaScript é `js/config.js`, usado para configurar os links do WhatsApp.
+PÁGINAS
+- index.html: página inicial
+- categorias.html: visão geral das categorias
+- perfumaria.html: perfumes femininos, masculinos e infantis
+- cuidados-pessoais.html: hidratantes, óleos corporais, desodorantes/antitranspirantes, sabonetes líquidos e em barra e Body Splash
+- beleza.html: cuidados capilares e maquiagem
+- moda.html: moda feminina, masculina e infantil
+- presentes.html: kits e presentes
+- sobre.html: sobre a loja
+- contato.html: contato
 
-## Como configurar o WhatsApp
-Abra `js/config.js` e altere `whatsapp` para o número completo com código do país e DDD, somente números. Exemplo: `5588999999999`.
+ARQUIVOS DE ESTILO E FUNÇÕES
+- style.css: toda a aparência do site
+- script.js: somente contato, mensagem do WhatsApp e menu hambúrguer
 
-## Como adicionar produtos e imagens
-Cada categoria tem quatro cartões de exemplo diretamente no HTML. Edite nome, descrição e valor. Troque o caminho `src` da tag `<img>` pelo nome da imagem que você colocar na pasta `imagens/`.
+IMAGENS
+Coloque suas imagens na pasta "imagens". Cada cartão já tem uma tag <img> preparada.
+Os nomes de imagem usados nas páginas de categoria:
+Perfumaria: produto-perfumaria-feminino-01.jpg, produto-perfumaria-feminino-02.jpg,
+produto-perfumaria-masculino-01.jpg, produto-perfumaria-masculino-02.jpg,
+produto-perfumaria-infantil-01.jpg, produto-perfumaria-infantil-02.jpg.
+Cuidados pessoais: produto-hidratante-01.jpg, produto-hidratante-02.jpg,
+produto-oleo-01.jpg, produto-oleo-02.jpg, produto-desodorante-01.jpg,
+produto-desodorante-02.jpg, produto-sabonete-01.jpg, produto-sabonete-02.jpg,
+produto-body-splash-01.jpg, produto-body-splash-02.jpg.
+Beleza: produto-capilar-01.jpg, produto-capilar-02.jpg, produto-maquiagem-01.jpg,
+produto-maquiagem-02.jpg.
+Moda: produto-moda-feminina-01.jpg, produto-moda-feminina-02.jpg,
+produto-moda-masculina-01.jpg, produto-moda-masculina-02.jpg,
+produto-moda-infantil-01.jpg, produto-moda-infantil-02.jpg.
+Presentes: produto-kit-01.jpg, produto-kit-02.jpg.
+Também use: logo.png, banner-inicial.jpg, categoria-perfumaria.jpg,
+categoria-cuidados.jpg, categoria-beleza.jpg, categoria-moda.jpg,
+categoria-presentes.jpg, produto-destaque-01.jpg, produto-destaque-02.jpg,
+sobre-marija.jpg.
 
-Exemplo: `imagens/perfumes-produto-01.jpg`.
+CONTATO E MENSAGEM
+Em cada arquivo HTML, no início da tag body, altere:
+data-phone="5585992194405"
+para o telefone da loja em formato internacional, somente números (55 + DDD + número).
+Altere também o texto de data-mensagem para a mensagem desejada.
 
-Você pode duplicar ou remover blocos `<article class="product-card">` conforme a quantidade de produtos.
+CADASTRAR PRODUTOS
+Duplique um bloco <article class="product-card"> dentro da subcategoria correta e altere o caminho da imagem, nome, descrição e preço.
 
-## Arquivos
-- `index.html`: página inicial.
-- As outras páginas HTML: uma por categoria.
-- `css/style.css`: toda a aparência e responsividade.
-- `js/config.js`: configuração única do WhatsApp.
-- `imagens/`: pasta para suas imagens.
-
-Observação: os arquivos CSS e JavaScript originais não foram enviados nesta conversa. Por isso, esta entrega usa uma folha de estilos nova, criada a partir da estrutura e identidade descritas nos HTML recebidos. Os nomes, descrições e preços dos produtos são campos de exemplo para preenchimento manual.
+O site não possui carrinho, banco de dados ou painel administrativo. Os produtos são cadastrados manualmente no HTML.
+Para visualizar, extraia o ZIP e abra o index.html no navegador.

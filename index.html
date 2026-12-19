@@ -1,226 +1,103 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Catálogo digital de perfumes e produtos de beleza.">
-  <meta name="theme-color" content="#faf7f3">
-  <title>Essência Perfumaria | Catálogo</title>
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo Marija - perfumaria, moda, beleza e autocuidado.">
+  <title>Início | Marija</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-phone="5585992194405">
 
-  <header class="topbar">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">M.</span>
-      <span class="brand-name">Marija 
-        <strong>MODA & PERFUMARIA</strong>
-        <small>BELEZA • ESTILO • PERFUME</small>
-      </span>
+<header class="site-header">
+  <div class="container header-inner">
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <a class="brand" href="index.html" aria-label="Marija - início">
+      <!-- Troque logo.png pela sua logo -->
+      <img src="" alt="Logo Marija" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span class="brand-fallback" style="display:none"><strong><span style="font-size:18px"></span></strong><small>MARIJA VARIEDADES</small></span>
     </a>
-
-    <nav class="nav" aria-label="Navegação principal">
-      <a href="#categorias">Categorias</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
-    </nav>
-
-    <a class="button button-small" data-whatsapp href="#">
-      Fale conosco ↗
-    </a>
-  </header>
-
-  <main>
-    <section class="hero" id="inicio">
-      <div>
-        <p class="eyebrow">SUA BELEZA, SUA ESSÊNCIA</p>
-
-        <h1>Encontre sua próxima<br>
-          <em>fragrância favorita.</em>
-        </h1>
-
-        <p class="hero-text">Explore nosso catálogo de perfumes, hidratantes e produtos de cuidado pessoal. Escolha sua categoria e fale conosco para consultar opções, disponibilidade e valores.</p>
-
-        <div class="hero-actions">
-          <a class="button" data-whatsapp href="#">Consultar pelo WhatsApp ↗</a>
-
-          <a class="text-link" href="#categorias">Explorar catálogo ↓</a>
-        </div>
-
-      </div>
-
-      <div class="hero-panel">
-
-        <div class="hero-logo">
-          <img src="imagens/logo-marijá-loja-livia (modelo-oficial).png" alt="Logo da loja">
-        </div>
-
-        <div class="hero-note">
-          <b>Um aroma para cada momento.</b>Descubra o que combina com você.
-        </div>
-
-      </div>
-
-    </section>
-
-    <div class="trust-strip">
-      <span>✦ Perfumes e fragrâncias</span>
-      <span>✦ Moda & estilo</span>
-      <span>✦ Beleza e autocuidado</span>
+    <div class="header-actions">
+      <a class="icon-link" href="produtos.html" aria-label="Pesquisar produtos"></a>
+      <a class="icon-link" data-contato data-mensagem-whatsapp href="#" aria-label="WhatsApp"></a>
     </div>
+  </div>
+  <nav class="main-nav" id="menu-principal">
+    <a href="index.html">Início</a>
+    <a href="#categorias">Categorias</a>
+  </nav>
+</header>
 
-    <section class="section" id="categorias">
-      <div class="section-heading">
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Beleza em<br><em>cada detalhe.</em></h1>
+      <p>Perfumaria, moda e autocuidado para você.</p>
+      <a class="btn" href="#categorias">Explorar catálogo 
+        <span>›</span>
+      </a>
+    </div>
+    <div class="hero-media"><!-- Imagem principal: substitua banner-inicial.jpg --><img src="imagens/banner-inicial.jpg" alt="Destaque da loja"></div>
+  </section>
+
+  <section class="section container" id="categorias">
+    <h2 class="section-title">Nossas categorias</h2>
+    <div class="category-list">
+      <article class="category-card"><div class="category-image"><img src="imagens/categoria-perfumaria.jpg" alt="Imagem da categoria perfumaria"></div><div class="category-content"><h3><a href="perfumaria.html">Perfumaria</a></h3><a href="perfumaria.html#femininos">Perfumes femininos</a><a href="perfumaria.html#masculinos">Perfumes masculinos</a><a href="perfumaria.html#infantis">Perfumes infantis</a></div></article>
+      <article class="category-card"><div class="category-image"><img src="imagens/categoria-cuidados.jpg" alt="Imagem da categoria cuidados pessoais"></div><div class="category-content"><h3><a href="cuidados-pessoais.html">Cuidados pessoais</a></h3><a href="cuidados-pessoais.html#hidratantes">Hidratantes corporais</a><a href="cuidados-pessoais.html#oleos">Óleos corporais</a><a href="cuidados-pessoais.html#desodorantes">Desodorantes e antitranspirantes</a><a href="cuidados-pessoais.html#sabonetes">Sabonetes líquidos e em barra</a></div></article>
+      <article class="category-card"><div class="category-image"><img src="imagens/categoria-beleza.jpg" alt="Imagem da categoria beleza"></div><div class="category-content"><h3><a href="beleza.html">Beleza</a></h3><a href="beleza.html#capilares">Cuidados capilares</a><a href="beleza.html#maquiagem">Maquiagem</a></div></article>
+      <article class="category-card"><div class="category-image"><img src="imagens/categoria-moda.jpg" alt="Imagem da categoria moda"></div><div class="category-content"><h3><a href="moda.html">Moda</a></h3><a href="moda.html#moda-feminina">Moda feminina</a><a href="moda.html#moda-masculina">Moda masculina</a><a href="moda.html#moda-infantil">Moda infantil</a></div></article>
+      <article class="category-card"><div class="category-image"><img src="imagens/categoria-presentes.jpg" alt="Imagem da categoria presentes"></div><div class="category-content"><h3><a href="presentes.html">Presentes</a></h3><a href="presentes.html#kits">Kits e presentes</a></div></article>
+    </div>
+  </section>
+
+  <section class="section container">
+    <h2 class="section-title">Produtos em destaque</h2>
+    <div class="products">
+      <article class="product-card">
+        <div class="product-image">
+          <img src="imagens/produto-destaque-01.jpg" alt="Foto do produto">
+        </div>
         <div>
-          <p class="eyebrow">EXPLORE NOSSO CATÁLOGO</p>
-          <h2>Escolha uma categoria<br>
-            <em>e descubra seus favoritos.</em>
-          </h2>
+          <h3>Coffee Man Duo</h3>
+          <small>100 ml</small>
+          <p class="price">R$ 99,99</p>
+          <a class="order-link" data-mensagem-whatsapp data-contato data-mensagem="Ola gostei desse produto (Coffee Man Duo),ainda esta disponivel?"href="#">Fazer pedido ›
+          </a>
         </div>
+        </article>
+      <article class="product-card"><div class="product-image"><img src="imagens/produto-destaque-02.jpg" alt="Foto do produto"></div><div><h3>Luna Rosé</h3><small>Perfume</small><p class="price">R$ 89,99</p><a class="order-link" data-mensagem-whatsapp data-contato data-mensagem="Ola gostei desse produto (Luna Rosé) ,ainda esta disponivel?" href="#">Fazer pedido ›</a></div></article>
+    </div>
+    <div class="center"><a class="btn" href="">Ver todos os produtos ›</a></div>
+  </section>
 
-        <p>Toque em uma das áreas para abrir a página completa de produtos e consultar cada opção diretamente pelo WhatsApp.</p>
+  <section class="section container">
+    <h2 class="section-title">Por que escolher a Marija?</h2>
+    <div class="benefits">
+      <div class="benefit">Qualidade</div>
+      <div class="benefit">Atendimento<br>personalizado</div>
+      <div class="benefit">Praticidade</div>
+    </div>
+  </section>
 
-      </div>
+  <section class="about-band">
+    <div class="about-copy"><h2>Sobre a Marija</h2><p>Reunimos perfumaria, beleza, moda e autocuidado em um só lugar.</p></div>
+    <div class="about-image"><img src="imagens/sobre-marija.jpg" alt="Imagem institucional da Marija"></div>
+  </section>
 
-      <div class="category-grid">
-        <a class="category-card" href="perfumes.html">
+  <section class="delivery container">
+    <h2>Entregas e atendimento</h2>
+    <div class="delivery-row"><strong>Entrega grátis a partir de R$ 50,00</strong><p>Em áreas selecionadas de Baturité, conforme disponibilidade. Envie sua localização para consultar.</p></div></div>
+    <div class="delivery-row"><div><strong>Retirada na loja · Baturité-CE</strong></div></div>
+    <div class="socials"><a class="btn whatsapp" data-contato data-mensagem-whatsapp href="#">WhatsApp</a><a class="btn instagram" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></div>
+  </section>
+</main>
 
-          <span class="category-number">01 / PERFUMARIA</span>
-
-          <div>
-            <h3>Perfumes</h3>
-            <p>Fragrâncias femininas, masculinas e opções para todos os momentos.</p>
-          </div>
-
-          <span class="category-arrow">↗</span>
-        </a>
-
-        <a class="category-card" href="hidratantes.html">
-          <span class="category-number">02 / PERFUMARIA</span>
-
-          <div>
-            <h3>Hidratantes</h3>
-            <p>Cuidados para deixar a pele macia, perfumada e bem cuidada.</p>
-          </div>
-
-          <span class="category-arrow">↗</span>
-        </a>
-
-        <a class="category-card" href="body-splash.html">
-          <span class="category-number">03 / PERFUMARIA</span>
-
-          <div>
-            <h3>Body Splash</h3>
-            <p>Perfumes leves e refrescantes para reaplicar ao longo do dia.</p>
-          </div>
-
-          <span class="category-arrow">↗</span>
-        </a>
-
-        <a class="category-card" href="desodorantes.html">
-          <span class="category-number">04 / PERFUMARIA</span>
-
-          <div>
-            <h3>Desodorantes</h3>
-            <p>Produtos para complementar sua rotina de cuidado e frescor.</p>
-          </div><span class="category-arrow">↗</span>
-
-        </a>
-
-        <a class="category-card" href="sabonetes.html">
-          <span class="category-number">05 / PERFUMARIA</span>
-
-          <div>
-            <h3>Sabonetes Líquidos</h3>
-            <p>Limpeza delicada e fragrâncias agradáveis para o banho.</p>
-          </div>
-
-          <span class="category-arrow">↗</span>
-        </a>
-
-        <a class="category-card" href="cuidados-corpo.html">
-          <span class="category-number">06 / PERFUMARIA</span>
-
-          <div>
-            <h3>Cuidados com o Corpo</h3>
-            <p>Uma seleção de produtos para completar seu ritual de autocuidado.</p>
-          </div>
-
-          <span class="category-arrow">↗</span>
-        </a>
-
-        <a class="category-card" href="maquiagem.html">
-          <span class="category-number">07 / PERFUMARIA</span>
-
-          <div>
-            <h3>Maquiagem & Beleza</h3>
-            <p>Itens de beleza para realçar seu estilo em qualquer ocasião.</p>
-          </div>
-
-          <span class="category-arrow">↗</span>
-        </a>
-
-      </div>
-
-    </section>
-
-    <section class="about-section" id="sobre">
-
-      <div class="about-art">
-        <div class="seal">ESSÊNCIA
-          <small>BELEZA • CUIDADO • PERFUME</small>
-        </div>
-      </div>
-
-      <div class="about-copy">
-        <p class="eyebrow">PRAZER, SOMOS A ESSÊNCIA</p>
-        <h2>Seu cuidado diário<br>
-          <em>merece esse carinho.</em>
-        </h2>
-
-        <p>Reunimos categorias de perfumaria, beleza e cuidados pessoais para facilitar sua escolha. Navegue pelo catálogo, conheça os produtos e fale com nossa equipe para saber mais.</p>
-
-        <p>As imagens e informações dos produtos podem ser adicionadas e atualizadas diretamente nas páginas de cada categoria.</p>
-
-      </div>
-
-    </section>
-
-    <section class="booking" id="contato">
-
-      <div>
-        <p class="eyebrow">FICOU INTERESSADO?</p>
-        <h2>Vamos encontrar<br>
-          <em>seu próximo favorito.</em>
-        </h2>
-        <p>Entre em contato para consultar produtos, preços e disponibilidade.</p>
-      </div>
-
-      <a class="button button-light" data-whatsapp href="#">Conversar no WhatsApp ↗</a>
-
-    </section>
-
-  </main>
-
-  <footer class="footer">
-
-    <a class="brand" href="#inicio">
-      <span class="brand-mark">M.</span>
-      <span class="brand-name">Moda & 
-        <strong>PERFUMARIA</strong>
-        <small>BELEZA • ESTILO • PERFUME</small>
-      </span>
-    </a>
-
-    <p>Adicione aqui sua cidade e estado</p>
-
-    <a href="https://instagram.com/" target="_blank" rel="noopener">
-      Instagram ↗
-    </a>
-
-    <small>
-      © 2026 Marija - Moda & Perfumaria. Todos os direitos reservados.
-    </small>
-
-  </footer>
-  <script src="js/config.js"></script>
-</body>
-</html>
+<footer class="site-footer">
+  <a href="index.html" class="footer-brand">MARIJA</a>
+  <nav class="footer-nav"><a href="index.html">Início</a><a href="categorias.html">Categorias</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a></nav>
+  <p style="font-size:11px;margin:12px 0 0;color:#f0d9c4">© Marija - Todos os direitos reservados.</p>
+</footer>
+<script src="script.js"></script>
+</body></html>
