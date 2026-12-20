@@ -57,9 +57,9 @@ img{
 }
 
 .brand img{
-  width:126px;
+  width:90px;
   height:62px;
-  object-fit:contain
+  object-fit:cover;
 }
 
 .brand-fallback{
@@ -229,8 +229,8 @@ img{
   padding:10px 14px
 }
 
-.category-content h3{
-  font: bold 23px Georgia,serif;
+.category-content h3 a{
+  font: bolder 20px Georgia,serif;
   color:var(--vinho);
   margin:0 0 4px
 }
@@ -239,9 +239,10 @@ img{
   display:flex;
   justify-content:space-between;
   align-items:center;
-  font-size:14px;
+  font-size:15px;
   padding:3px 0
 }
+
 
 .category-content a:after{
   content:"›";
@@ -547,8 +548,8 @@ img{
   min-height:150px;
 }
 
- .category-content h3{
-  font-size:25px;
+ .category-content h3 a{
+  font-size:17px;
 }
 
  .products{
@@ -569,6 +570,12 @@ img{
 
  .header-inner{
  min-height:70px;
+}
+
+.brand img{
+  width:70px;
+  height:62px;
+  object-fit:cover;
 }
 
  .hero{
@@ -596,7 +603,10 @@ img{
  .category-card{
   grid-template-columns:43% 1fr;
   min-height:112px;
+  
 }
+
+
 
  .category-image{
   min-height:112px;
@@ -606,11 +616,11 @@ img{
   padding:8px 10px;
 }
 
- .category-content h3{
-  font-size:19px;
+ .category-content h3 a{
+  font-size:15px;
 }
  .category-content a{
-  font-size:12px;
+  font-size:13px;
   padding:2px 0
 }
 
@@ -627,6 +637,8 @@ img{
  .product-image{
   height:100px;
 }
+
+
 
  .product-card h3{
   font-size:15px;
@@ -665,7 +677,8 @@ img{
 }
 
  .category-tile h2{
-  font-size:17px;padding:9px
+  font-size:17px;
+  padding:9px
 }
 
 }
