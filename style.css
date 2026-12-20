@@ -64,8 +64,8 @@ img{
 .brand img{
   width:120px;
   height:62px;
-  object-fit:containd;
-  margin-right: 30px;
+  object-fit:contain;
+  margin-right: 40px;
 }
 
 
@@ -325,8 +325,11 @@ img{
 }
 
 .about-band{
-  background:var(--creme-2);display:grid;grid-template-columns:1fr 1fr;align-items:center;
+  background:var(--creme-2);
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;
 }
+
 
 .about-copy{
   padding:22px max(16px,calc((100vw - var(--largura))/2));
@@ -350,7 +353,7 @@ img{
 .about-image img{
   width:100%;
   height:100%;
-  object-fit:cover;
+  object-fit:contain;
 }
 
 .delivery{
@@ -570,7 +573,7 @@ img{
 }
 
 .brand img{
-  width:70px;
+  width:80px;
   height:62px;
   object-fit:contain;
 }
