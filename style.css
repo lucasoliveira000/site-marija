@@ -49,17 +49,21 @@ img{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:18px
+  gap:18px;
+  
 }
 
 .brand{
-  display:flex;align-items:center;justify-content:center;min-width:130px
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-width:130px;
 }
 
 .brand img{
-  width:90px;
+  width:120px;
   height:62px;
-  object-fit:cover;
+  object-fit:contain;
 }
 
 .brand-fallback{
@@ -69,11 +73,7 @@ img{
   line-height:1
 }
 
-.brand-fallback strong{
-  display:block;
-  font-size:30px;
-  font-weight:400
-}
+
 
 .brand-fallback small{
   font-size:10px;
@@ -516,6 +516,11 @@ img{
   justify-content:space-between
 }
 
+
+.brand img{
+  
+}
+
  .main-nav{
   display:flex!important;
   justify-content:center;
@@ -575,7 +580,7 @@ img{
 .brand img{
   width:70px;
   height:62px;
-  object-fit:cover;
+  object-fit:contain;
 }
 
  .hero{
