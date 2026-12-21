@@ -17,10 +17,11 @@ html{
 }
 
 body{
+  padding-top: 40px;
   margin:0;
   background:var(--creme);
   color:var(--texto);
-  font-family:Arial,Helvetica,sans-serif
+  font-family:Arial,Helvetica,sans-serif;
 }
 
 a{
@@ -39,19 +40,26 @@ img{
 }
 
 .site-header{
+  width: 100vw;
   background:var(--vinho);
   color:#fff;
-  position:relative;
   z-index:10;
+  position: fixed;
+  top: 0px;
+
 }
 
 .header-inner{
-  min-height:76px;
+  min-height:50px;
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:18px;
   
+}
+
+main{
+  padding-top: 50px;
 }
 
 .brand{
@@ -75,11 +83,6 @@ img{
   letter-spacing:4px;
 }
 
-.header-actions{
-  display:flex;
-  align-items:center;
-  gap:16px;
-}
 
 .icon-link,.menu-toggle{
   border:0;
