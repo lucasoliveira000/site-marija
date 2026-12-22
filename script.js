@@ -31,7 +31,7 @@ function carregarMensagem() {
 
         // Monta a mensagem com o link separado
         const mensagemCompleta = linkImagem
-            ? `${mensagem}\n\nVeja a imagem do produto:\n${linkImagem}`
+            ? `${mensagem}\n\nVizualizar imagem do produto:\n${linkImagem}`
             : mensagem;
 
         // Gera o link do WhatsApp
